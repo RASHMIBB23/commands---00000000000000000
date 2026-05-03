@@ -1,0 +1,41 @@
+1)mvn archetype:generate
+2)archetype:maven-archetype-quickstart
+
+
+last cd <hello> (project name)
+> mvn compile
+> java -cp target/classes com.example.App
+-----------------------------------------------------------------------------------------------------------------------------
+PROGRAM -03
+* gradle init
+* gradle run
+------------------------------------------------------------------------------------------------------------------------------
+PROGRAM-04
+* mvn archetype:
+> cd com.
+> gradle init
+> yes
+> 2
+> yes
+> code.
+go to test
+delete App
+& in code add the steps
+id 'application'
+application {
+    mainClass = 'com.App'
+
+
+> gradle build
+>gradle run
+
+--------------------------------------------------------------------------------------------------------------------------------------------------
+jenkins download
+* java -jar Jenkins.war --httpPort=9090
+(which port see correctly )
+* open localhost 9090
+* paste teh passoword
+---------------------------------------------------------------------------------------------------------------------------
+git remote add origin https://github.com/rashmi/hello.git
+git branch -M main
+git push -u origin main
