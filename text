@@ -36,9 +36,21 @@ jenkins download
 * open localhost 9090
 * paste teh passoword
 ---------------------------------------------------------------------------------------------------------------------------
+git init
+git add .
+git commit -m "this"
 git remote add origin https://github.com/rashmi/hello.git
 git branch -M main
 git push -u origin main
+
+---------------------------------------------------------------------------------
+
+project2
+mvn clean install
+
+project4
+gradlew clean build
+gradlew run
 
 
 
