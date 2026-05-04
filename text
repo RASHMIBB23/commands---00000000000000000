@@ -60,6 +60,95 @@ gradlew run
 
 
 
+Here is your Ansible Experiment-7 PPT content in very simple (plain) words 👇
+1. Update Your System
+Open Ubuntu terminal
+Run these commands:
+sudo apt update → updates package list
+sudo apt upgrade -y → upgrades all packages
+👉 Do this every time you start working in Ubuntu
+2. Install Ansible
+Install Ansible using:
+sudo apt install ansible -y
+Check if it is installed:
+ansible --version
+3. Create Inventory File
+👉 Inventory file = list of systems (hosts) you want to control
+Steps:
+Create file:
+gedit hosts.ini
+Add this:
+
+[local]
+localhost ansible_connection=local
+Meaning:
+[local] → group name
+localhost → your own system
+ansible_connection=local → run commands on same system
+4. Create Ansible Playbook
+👉 Playbook = file where you write automation steps
+Create file:
+gedit setup.yml
+5. Add This Code in Playbook
+
+---
+- name: Basic Server Setup
+  hosts: localhost
+  become: yes
+
+  tasks:
+  - name: Update apt cache
+    apt:
+      update_cache: yes
+
+  - name: Install Apache
+    apt:
+      name: apache2
+      state: present
+
+  - name: Start Apache service
+    service:
+      name: apache2
+      state: started
+      enabled: yes
+
+  - name: Create web page
+    copy:
+      dest: /var/www/html/index.html
+      content: "<h1>Ansible Web Server Working</h1>"
+6. Simple Explanation of Playbook
+name → what this task is about
+hosts → where to run (here: localhost)
+become: yes → use sudo
+Tasks:
+Update system packages
+Install Apache server
+Start Apache service
+Create a simple webpage
+7. Run the Playbook
+Run this command in terminal:
+
+sudo ansible-playbook -i hosts.ini setup.yml
+Meaning:
+ansible-playbook → runs playbook
+-i hosts.ini → uses inventory file
+setup.yml → your playbook
+Final Result
+👉 Your system will:
+Update packages
+Install Apache
+Start server
+Create a webpage
+If you want, I can also �⁠convert this into short viva answers or exam 5-mark answers 👍
+
+
+
+
+
+
+
+
+
 
 
 
