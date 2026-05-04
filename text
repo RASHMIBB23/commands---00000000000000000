@@ -142,6 +142,12 @@ Create a webpage
 If you want, I can also �⁠convert this into short viva answers or exam 5-mark answers 👍
 
 
+sudo systemctl status apache2
+sudo systemctl start apache2
+http://localhost
+sudo systemctl restart apache2
+
+
 
 
 
